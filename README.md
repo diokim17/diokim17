@@ -20,8 +20,12 @@ I'm also interested in how data quality and experimentation shape model performa
 
 ### 🏃 Training
 
+* **러닝스푼즈 매치업 | 국내 대기업 현직자의 컴퓨터 비전: Python, YOLO를 활용한 실무 프로젝트**
+  * *2026.11 ~ 2026.12*
+  * Computer Vision, YOLO, AI Project Development
+
 * **Codeit AI Engineer Bootcamp 13th**
-  * *2026.05 ~ Present*
+  * *2026.05 ~ 2026.12*
   * Machine Learning, Deep Learning, Computer Vision, LLM, AI Project Development
 
 ---
@@ -29,6 +33,12 @@ I'm also interested in how data quality and experimentation shape model performa
 ### 🚀 Projects
 
 #### 2026
+
+* [**원컷 네일 (Salon Ad Studio)**](https://github.com/minheouk/salon-ad-studio)
+  * 네일숍 운영자를 위한 생성형 AI 광고 이미지 제작 서비스
+  * **Role:** Full-Stack Development (서비스 개발)
+  * 광고 제작 화면(프론트엔드)과 FastAPI 백엔드 구현, 이미지 생성·수정 모델 API 연동
+  * 생성 결과 수정 이력·이미지 내보내기와 인스타그램 계정 연결·게시 기능 구현
 
 * [**K-TEST**](https://github.com/ktest6/k-test)
   * Korean Workplace Communication Assessment for Foreign Workers
